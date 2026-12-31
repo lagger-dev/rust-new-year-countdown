@@ -1,0 +1,9 @@
+[package]
+name = "rust-new-year-countdown"
+version = "0.1.0"
+edition = "2024"
+description = "UTC countdown to the next New Year"
+license = "MIT"
+
+[dependencies]
+chrono = "0.4"
